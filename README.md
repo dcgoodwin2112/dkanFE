@@ -33,7 +33,6 @@ A modern, responsive frontend application for browsing and visualizing open data
 
 ```bash
 git clone https://github.com/dcgoodwin2112/dkanFE.git
-cd dkanFE/frontend
 ```
 
 ### 2. Install Dependencies
